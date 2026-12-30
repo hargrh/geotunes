@@ -1,0 +1,60 @@
+:root {
+    --primary-bg: #F5E6D3;
+    --primary-text: #2A2A2A;
+    --coral-pink: #FF6B6B;
+    --mustard-yellow: #FFD93D;
+    --navy-blue: #1A365D;
+    --emerald-green: #2E7D32;
+    --error-red: #DC3545;
+    --success-green: #28A745;
+    --border-color: rgba(42, 42, 42, 0.1);
+    --button-font: 'Montserrat', sans-serif;
+    --transition-default: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+body {
+    margin: 0;
+    font-family: 'Montserrat' !important;
+    background-color: var(--primary-bg);
+    color: var(--primary-text);
+    /* font-family: 'Oleo Script'; */
+    min-height: 100vh;
+}
+
+html, body {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    overflow-x: hidden;
+    overflow-y: auto;
+}
+
+#root {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    margin-top: 70px;
+}
+
+button a {
+    text-decoration: none; 
+    color: #ffffff;
+}
+
+@media (max-width: 768px) {
+    .city-content-container {
+        flex-direction: column;
+    }
+
+    .map-section,
+    .right-panel {
+        width: 100%;
+        margin: 0 0 20px 0;
+        height: 300px;
+    }
+
+    .tabs button {
+        font-size: 0.9rem;
+    }
+}
