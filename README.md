@@ -1,4 +1,4 @@
-<picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="docs/banner-narrow-dark.svg"><source media="(max-width: 600px)" srcset="docs/banner-narrow-light.svg"><source media="(prefers-color-scheme: dark)" srcset="docs/banner-dark.svg"><img src="docs/banner-light.svg" alt="GeoTunes. Explore a city through its music, events and reviews. A team project for RPI ITWS 4500, spring 2025." width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark) and (max-width: 640px), (prefers-color-scheme: dark) and (min-width: 768px) and (max-width: 940px)" srcset="docs/banner-narrow-dark.svg"><source media="(max-width: 640px), (min-width: 768px) and (max-width: 940px)" srcset="docs/banner-narrow-light.svg"><source media="(prefers-color-scheme: dark)" srcset="docs/banner-dark.svg"><img src="docs/banner-light.svg" alt="GeoTunes. Explore a city through its music, events and reviews. A team project for RPI ITWS 4500, spring 2025." width="100%"></picture>
 
 **What does a city sound like?**
 Five of us built GeoTunes for RPI ITWS 4500 in spring 2025. Pick a city on a map or search for it, and the site shows a Spotify playlist, local events and a short description of that city.
@@ -80,7 +80,7 @@ Harry Hargreaves (team lead), Izik Bakhshiyev, Isaac Lee, Dure Mehmood and Coope
 
 **GeoTunes** is a dynamic web application that lets users explore global cities through the lens of music, events, and culture. Using geolocation and city search, GeoTunes delivers a curated Spotify playlist, localized event listings, and fun facts for any city. Users can create accounts, save their favorite events, and maintain personalized profiles.
 
-[Live App](https://server-address-removed.example/)
+The live site is no longer online.
 
 ---
 
@@ -124,7 +124,7 @@ GeoTunes uses environment variables for sensitive data like MongoDB URI and JWT 
 
 To run the server simply start the Azure VM and go to the base URL. This will automatically start the server.
 
-Base URL: https://server-address-removed.example/
+Base URL: (server address removed)
 
 ---
 
